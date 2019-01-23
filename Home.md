@@ -18,7 +18,8 @@ This is the summary of our work.
   Based on the answers we thought about the features to be included in our app and we divided the work of the 
   team.
 
-- FEATURE LIST: The main features are:
+- FEATURE LIST:
+  
   1. Ability to organize and plan a trip in all its aspects, all on one platform. | Estimated time: Front-End 7 
      days, Back-End 5 hours;
   2. Ability to share the travel plan with other users and travel with them. | Estimated Time: 3 days;
