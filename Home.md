@@ -29,9 +29,9 @@ Here you can find additional development information about our app.
   1. Ability to organize and plan a trip in all its aspects, all on one platform. | Estimated time: Front-End 7 
      days, Back-End 5 hours;
   2. Ability to share the travel plan with other users and travel with them. | Estimated Time: 3 days;
-  3. User review system. | Estimated time: 7 days;
-  4. Trips search function with filters. | Estimated time: 6 hours;
-  5. Log-In system and user profiles. | Estimated time: Front-End 2 hours, Back-End 5 hours.
+  3. Trips search function with filters. | Estimated time: 6 hours;
+  4. Log-In system and user profiles. | Estimated time: Front-End 2 hours, Back-End 5 hours.
+  5. User review system. | Estimated time: 7 days;
 #
 ### ROAD MAP
   Over the next month, ahead of Milestone 2, we will work to implement the client / server interaction 
