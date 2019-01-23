@@ -14,7 +14,7 @@ Here you can find additional development information about our app.
   An important external service that we will use is Firebase, especially regarding the authentication part of the user. 
   Lastly, about security, we will implement an HTTPS server to protect our messages via SSL and we will use a node-js 
   module called Helmet to prevent “man-in-the-middle” attacks with counterfeit certificates (you can see a clear paint on 
-  the slides of first milestone).
+  the slides of [first milestone](https://docs.google.com/presentation/d/1V3NEngYWi-IVNm8uyA-6jAlhKxV82ZXCWahTvfVvlZM/edit?usp=sharing)).
 #
 ### PROGRESS
   During this first part of development, we made a google survey focused on the 
@@ -41,7 +41,7 @@ Here you can find additional development information about our app.
   We will add user profiles, so, users could log into TravelMate.  
   Moreover, we will implement the trip creation by a user.  
   Other APIs will help us to complete the travel search function.  
-  We will also improve the graphic implementation of the android application.
+  We will also improve the graphic implementation of the android application.  
   Within Milestone 3 we will implement the user reviews system and a public beta along with other features and 
   fixes if needed.
 
